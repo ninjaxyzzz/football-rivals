@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FOOTBALL RIVALS</title>
+<meta name="claude:search" content="Catálogo de cartas do jogo de futebol FOOTBALL RIVALS. Permite pesquisar e filtrar jogadores por raridade, clube, posição e temporada e abrir cada carta. Visual escuro de colecionismo.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,700;1,800&display=swap">
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,#1d3a6b,#05080f 55%) #05080f;color:#eef2f7;font:18px 'Barlow Condensed','Arial Narrow',sans-serif}
+main{max-width:1200px;margin:auto;padding:24px 14px}
+h1{font:italic 800 clamp(46px,11vw,96px)/.9 'Barlow Condensed','Arial Narrow',sans-serif;margin:0 0 18px}
+h2{font-size:32px;margin:34px 0 12px}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.f>*,#x{font:inherit;color:inherit;background:#111a2b;border:1px solid #2b3a55;padding:11px;min-width:0}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:14px}
+.c{--a:#aeb6c2;--b:#3a404b;position:relative;overflow:hidden;font:inherit;color:inherit;text-align:left;padding:10px;border:2px solid var(--a);border-radius:16px;background:linear-gradient(160deg,var(--b),#07090e 70%);cursor:pointer}
+.c:active,.c:hover{filter:brightness(1.2)}
+.o{display:flex;justify-content:space-between;color:var(--a);font-size:17px}
+.p{aspect-ratio:1;margin:8px 0;border-radius:14px;background:radial-gradient(circle at 50% 30%,#fff3,transparent 60%),#0007;display:grid;place-items:center;color:#fff8;font-size:15px}
+.c b{display:block;font-size:23px;line-height:1}.c small{display:block;font-size:15px;opacity:.85;margin-top:3px}
+.Raro{--a:#4cb4ff;--b:#0a3a7a;box-shadow:0 0 12px #2589ff55}
+.Épico{--a:#c58bff;--b:#3d1470;box-shadow:0 0 16px #9b4dff66}
+.Lendário{--a:#ffe08a;--b:#8a6008;box-shadow:0 0 20px #ffc53d88;background:linear-gradient(145deg,#8a6008,#e9bd45 18%,#4a3000 40%,#120c00 70%,#a87a10)}
+.Mítico{--a:#ff5252;--b:#75000a;box-shadow:0 0 22px #ff1f2d88}
+.Secreto{--a:#e6ecff;--b:#000;box-shadow:0 0 24px #8fa6ff66}
+.Lendário::after,.Mítico::after,.Secreto::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 40%,#fff5 50%,transparent 60%);transform:translateX(-100%);animation:r 4s ease-in-out infinite}
+.Secreto::after{background:linear-gradient(115deg,transparent 35%,#7df3 45%,#fff5 50%,#d8f3 55%,transparent 65%)}
+.Mítico::before,.Secreto::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle,var(--a) 1px,transparent 2px) 0 0/47px 61px;opacity:.3;animation:s 9s linear infinite}
+@keyframes r{55%,100%{transform:translateX(100%)}}@keyframes s{to{background-position:47px -122px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+dialog{border:0;background:none;color:inherit;width:min(340px,92vw);padding:4px}dialog::backdrop{background:#000d}
+dialog .c{width:100%;cursor:default}#x{width:100%;margin-top:10px}
+a.c{display:block;text-decoration:none}.id{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:15px}.fl{font-size:22px}
+.es{display:inline-grid;place-items:center;width:26px;height:30px;flex:none;border-radius:4px 4px 13px 13px;border:1px solid #fff9;font-size:11px;color:#fff;text-shadow:0 1px 2px #000}
+#j{max-width:760px;margin:auto}#j .c{cursor:default;padding:18px}#j .p{max-width:380px;margin:12px auto}#j h2{font-size:42px;margin:6px 0}
+#j svg{display:block;width:100%;max-width:340px;margin:auto;fill:currentColor;font-size:14px}
+.a{display:grid;grid-template-columns:40px 1fr 30px;gap:8px;align-items:center}.a i{height:7px;background:#fff2}.a u{display:block;height:100%;background:var(--a)}
+[hidden]{display:none!important}
+.bd{width:27px;height:18px;border:1px solid #fff8;shape-rendering:crispEdges;flex:none}#j .a span:first-child{font-weight:700;line-height:1}#j .a small{font-size:11px;margin:0}.a{grid-template-columns:76px 1fr 30px!important}h4{margin:14px 0 8px;font-size:22px}#j .a u{transition:width .35s}.dest{font-size:30px;color:var(--a);margin-bottom:8px}.tags,.pb{display:flex;flex-wrap:wrap;gap:8px}.tags span{border:2px solid var(--a);background:#0008;padding:8px 12px;border-radius:20px;font-weight:700}.pb button{font:700 20px inherit;font-family:inherit;color:inherit;background:#0007;border:1px solid #fff4;border-radius:10px;padding:10px 14px;cursor:pointer;transition:background .25s;position:relative;z-index:1}.pb button[aria-pressed=true]{background:#1d8bff66;border-color:#6cc0ff}.chips{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:8px;overflow-x:auto;padding:10px 0;background:#05080fee}
+.chips button{font:700 18px inherit;font-family:inherit;white-space:nowrap;padding:9px 16px;border-radius:22px;border:1px solid var(--a,#fff6);background:#0b1220;color:inherit;cursor:pointer;transition:.2s}.chips button[aria-pressed=true]{background:var(--a,#eef2f7);color:#05080f}
+.f>*{border-radius:12px}h2{border-bottom:2px solid #fff2;padding-bottom:4px}
+.g .c{transition:transform .25s,filter .25s;animation:en .45s both;content-visibility:auto;contain-intrinsic-size:auto 300px}@keyframes en{from{opacity:0;translate:0 14px}}
+@media(hover:hover){.g .c:hover{transform:translateY(-6px) scale(1.025)}}.g .c:active{transform:scale(.97)}
+.g .Épico{animation:en .45s both,pulso 3.5s ease-in-out infinite}@keyframes pulso{50%{box-shadow:0 0 28px #b060ffaa}}
+.g .Mítico{animation:en .45s both,fogo 2.4s ease-in-out infinite}@keyframes fogo{50%{box-shadow:0 0 36px #ff2a2add}}
+.Raro{background:linear-gradient(160deg,#0a3a7a,#07090e 60%,#08254d)}</style></head><body><main>
+<h1>FOOTBALL RIVALS</h1>
+<nav class="chips" aria-label="Raridades"></nav><div class="f"><input id="q" type="search" placeholder="Pesquisar jogador" aria-label="Pesquisar jogador"><select id="raridade"><option value="">Raridade</option></select><select id="clube"><option value="">Clube</option></select><select id="posicao"><option value="">Posição</option></select><select id="temporada"><option value="">Temporada</option></select></div>
+<p id="n" aria-live="polite"></p><div id="l"></div>
+</main>
+<div id="j" hidden><p><button id="x">← Voltar ao catálogo</button></p><div id="v"></div></div>
+<script>
+const K={MU:"Manchester United",MC:"Manchester City",CH:"Chelsea",AR:"Arsenal",BA:"Barcelona",RM:"Real Madrid",JU:"Juventus",TO:"Tottenham",LI:"Liverpool",BM:"Bayern de Munique",AT:"Atlético de Madrid",IM:"Inter de Milão"};
+const P=["Goleiro","Defensor","Meio-campista","Atacante"];
+const D={
+"Comum":[
+"André Onana,MU,2024;Kepa Arrizabalaga,CH,2022;David de Gea,MU,2023;Loris Karius,LI,2018;Claudio Bravo,MC,2017;Neto,BA,2020;Rui Patrício,Roma,2023;Bernd Leno,AR,2022",
+"Harry Maguire,MU,2023;Eric Dier,TO,2022;Marcos Alonso,BA,2022;Benjamin Mendy,MC,2018;Shkodran Mustafi,AR,2019;David Luiz,AR,2020;Victor Lindelöf,MU,2022;Alex Sandro,JU,2023;Sergi Roberto,BA,2022;Nicolás Otamendi,Benfica,2022;Samuel Umtiti,BA,2019;Héctor Bellerín,AR,2018",
+"Dele Alli,TO,2020;Philippe Coutinho,Aston Villa,2022;Jesse Lingard,MU,2021;Ross Barkley,CH,2020;Arthur Melo,JU,2021;Renato Sanches,Lille,2022;Tanguy Ndombele,TO,2021;Fred,MU,2022;James Rodríguez,Everton,2021;Isco,RM,2019;Houssem Aouar,Lyon,2020;Saúl Ñíguez,AT,2021",
+"Antony,MU,2023;Richarlison,TO,2023;João Félix,AT,2022;Memphis Depay,BA,2021;Anthony Martial,MU,2021;Álvaro Morata,CH,2018;Timo Werner,CH,2021;Nicolas Pépé,AR,2021;Christian Pulisic,CH,2020;Alexandre Lacazette,AR,2021;Mauro Icardi,PSG,2020;Eden Hazard,RM,2020"],
+"Raro":[
+"Emiliano Martínez,Aston Villa,2023;David Raya,AR,2024;Wojciech Szczęsny,JU,2020;Yann Sommer,IM,2023;Jordan Pickford,Everton,2023;Keylor Navas,PSG,2021;Ederson,MC,2024;Unai Simón,Athletic Bilbao,2024",
+"Thiago Silva,CH,2021;Raphaël Varane,RM,2020;Jules Koundé,BA,2024;Ronald Araújo,BA,2023;Matthijs de Ligt,Ajax,2019;John Stones,MC,2022;Lisandro Martínez,MU,2023;Marquinhos,PSG,2022;Éder Militão,RM,2022;Andrew Robertson,LI,2020;Reece James,CH,2022;Achraf Hakimi,PSG,2023",
+"Casemiro,RM,2020;Jorginho,CH,2021;Bruno Fernandes,MU,2023;Federico Valverde,RM,2023;İlkay Gündoğan,MC,2023;Bernardo Silva,MC,2022;Mason Mount,CH,2021;Frenkie de Jong,BA,2021;Marco Verratti,PSG,2020;James Maddison,TO,2024;Declan Rice,AR,2024;Enzo Fernández,CH,2024",
+"Neymar,Santos,2025;Luis Suárez,AT,2021;Karim Benzema,RM,2020;Romelu Lukaku,IM,2021;Sadio Mané,LI,2020;Riyad Mahrez,MC,2022;Son Heung-min,TO,2022;Gabriel Jesus,MC,2021;Lautaro Martínez,IM,2022;Marcus Rashford,MU,2023;Ousmane Dembélé,BA,2019;Di María,JU,2022"],
+"Épico":[
+"Alisson,LI,2022;Ederson,MC,2021;Thibaut Courtois,RM,2021;Gianluigi Donnarumma,Milan,2021;Manuel Neuer,BM,2020;Jan Oblak,AT,2021",
+"Virgil van Dijk,LI,2022;Rúben Dias,MC,2021;Sergio Ramos,RM,2014;Marcelo,RM,2016;Dani Alves,BA,2015;Gerard Piqué,BA,2015;Giorgio Chiellini,JU,2017;Leonardo Bonucci,JU,2017;Ashley Cole,CH,2010;Patrice Evra,MU,2009;Carles Puyol,BA,2009;Philipp Lahm,BM,2013",
+"Kevin De Bruyne,MC,2021;Toni Kroos,RM,2017;Xavi,BA,2010;Andrés Iniesta,BA,2010;Luka Modrić,RM,2016;Steven Gerrard,LI,2008;Frank Lampard,CH,2009;Paul Scholes,MU,2008;Yaya Touré,MC,2014;Cesc Fàbregas,CH,2015;Kaká,Milan,2005;Mesut Özil,RM,2012",
+"Mohamed Salah,LI,2022;Robert Lewandowski,BM,2020;Kylian Mbappé,PSG,2022;Vinícius Júnior,RM,2022;Jude Bellingham,RM,2024;Erling Haaland,MC,2023;Harry Kane,TO,2023;Didier Drogba,CH,2010;Wayne Rooney,MU,2010;Samuel Eto'o,BA,2009;Sergio Agüero,MC,2015;Zlatan Ibrahimović,PSG,2013"],
+"Lendário":[
+"Iker Casillas,RM,2010;Gianluigi Buffon,JU,2016;Petr Čech,CH,2005;Edwin van der Sar,MU,2008;Oliver Kahn,BM,2002",
+"Sergio Ramos,RM,2016/17;Marcelo,RM,2017/18;Dani Alves,BA,2011/12;Paolo Maldini,Milan,2003;Fabio Cannavaro,Itália,2006;Alessandro Nesta,Milan,2003;John Terry,CH,2005;Rio Ferdinand,MU,2008",
+"Luka Modrić,RM,2017/18;Andrés Iniesta,BA,2011/12;Xavi,BA,2011/12;Andrea Pirlo,JU,2012;Patrick Vieira,AR,2004;Clarence Seedorf,Milan,2007;Zinedine Zidane,RM,2003;Frank Rijkaard,Milan,1989",
+"Cristiano Ronaldo,MU,2007/08;Lionel Messi,BA,2018/19;Neymar,BA,2016/17;Erling Haaland,MC,2022/23;Luis Suárez,BA,2015/16;Thierry Henry,AR,2005/06;Ronaldo Fenômeno,RM,2003;Ruud van Nistelrooy,MU,2002/03"],
+"Mítico":[
+"Manuel Neuer,BM,2013/14;Lev Yashin,,auge da carreira;Gianluigi Buffon,JU,2002/03",
+"Cafu,Milan,2005;Roberto Carlos,RM,2002;Franz Beckenbauer,,auge da carreira;Virgil van Dijk,LI,2018/19",
+"Ronaldinho,BA,2004/05;Kaká,Milan,2005/06;Zinedine Zidane,JU,1997/98;Lothar Matthäus,,auge da carreira",
+"Lionel Messi,Inter Miami,2025;Cristiano Ronaldo,RM,2013/14;Ronaldo Fenômeno,IM,1997/98;Thierry Henry,AR,2003/04;Ronaldinho,BA,2005/06;Eusébio,,auge da carreira"],
+"Secreto":[
+"Lev Yashin,,temporada histórica do auge",
+"Paolo Maldini,Milan,1993/94",
+"Kaká,Milan,2006/07;Zinedine Zidane,RM,2001/02",
+"Lionel Messi,BA,2011/12;Cristiano Ronaldo,RM,2016/17;Neymar,BA,2014/15;Pelé,,auge da carreira"]};
+const C=Object.entries(D).flatMap(([raridade,g])=>g.flatMap((s,i)=>s.split(";").map(x=>{const [nome,c,temporada]=x.split(",");return{nome,raridade,clube:K[c]||c,temporada,posicao:P[i]}})));
+const $=id=>document.getElementById(id),F=["raridade","clube","posicao","temporada"];
+const norm=s=>s.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase();
+const N={br:"Brasil:Neto,David Luiz,Alex Sandro,Arthur Melo,Philippe Coutinho,Fred,Antony,Richarlison,Ederson,Thiago Silva,Marquinhos,Éder Militão,Casemiro,Neymar,Gabriel Jesus,Alisson,Marcelo,Dani Alves,Kaká,Vinícius Júnior,Cafu,Roberto Carlos,Ronaldo Fenômeno,Ronaldinho,Pelé",
+es:"Espanha:Kepa Arrizabalaga,David de Gea,Marcos Alonso,Sergi Roberto,Héctor Bellerín,Isco,Saúl Ñíguez,Álvaro Morata,David Raya,Unai Simón,Iker Casillas,Sergio Ramos,Gerard Piqué,Carles Puyol,Xavi,Andrés Iniesta,Cesc Fàbregas",
+eng:"Inglaterra:Harry Maguire,Eric Dier,Dele Alli,Jesse Lingard,Ross Barkley,Jordan Pickford,John Stones,Reece James,Mason Mount,James Maddison,Declan Rice,Marcus Rashford,Ashley Cole,Steven Gerrard,Frank Lampard,Paul Scholes,Jude Bellingham,Harry Kane,Wayne Rooney,John Terry,Rio Ferdinand",
+fr:"França:Benjamin Mendy,Samuel Umtiti,Tanguy Ndombele,Houssem Aouar,Anthony Martial,Alexandre Lacazette,Raphaël Varane,Jules Koundé,Karim Benzema,Ousmane Dembélé,Patrice Evra,Kylian Mbappé,Thierry Henry,Patrick Vieira,Zinedine Zidane",
+de:"Alemanha:Loris Karius,Bernd Leno,Shkodran Mustafi,Timo Werner,Manuel Neuer,Philipp Lahm,Toni Kroos,Mesut Özil,Oliver Kahn,İlkay Gündoğan,Lothar Matthäus,Franz Beckenbauer",
+ar:"Argentina:Nicolás Otamendi,Mauro Icardi,Emiliano Martínez,Lisandro Martínez,Enzo Fernández,Lautaro Martínez,Di María,Sergio Agüero,Lionel Messi",
+it:"Itália:Jorginho,Marco Verratti,Gianluigi Donnarumma,Giorgio Chiellini,Leonardo Bonucci,Gianluigi Buffon,Fabio Cannavaro,Alessandro Nesta,Paolo Maldini,Andrea Pirlo",
+nl:"Holanda:Memphis Depay,Matthijs de Ligt,Frenkie de Jong,Virgil van Dijk,Edwin van der Sar,Ruud van Nistelrooy,Clarence Seedorf,Frank Rijkaard",
+pt:"Portugal:Rui Patrício,Renato Sanches,João Félix,Rúben Dias,Cristiano Ronaldo,Bernardo Silva,Bruno Fernandes,Eusébio",
+be:"Bélgica:Eden Hazard,Thibaut Courtois,Kevin De Bruyne,Romelu Lukaku",uy:"Uruguai:Ronald Araújo,Federico Valverde,Luis Suárez",ci:"Costa do Marfim:Nicolas Pépé,Didier Drogba,Yaya Touré",
+cm:"Camarões:André Onana,Samuel Eto'o",se:"Suécia:Victor Lindelöf,Zlatan Ibrahimović",pl:"Polônia:Wojciech Szczęsny,Robert Lewandowski",no:"Noruega:Erling Haaland",cl:"Chile:Claudio Bravo",co:"Colômbia:James Rodríguez",us:"Estados Unidos:Christian Pulisic",ch:"Suíça:Yann Sommer",cr:"Costa Rica:Keylor Navas",sct:"Escócia:Andrew Robertson",ma:"Marrocos:Achraf Hakimi",sn:"Senegal:Sadio Mané",dz:"Argélia:Riyad Mahrez",kr:"Coreia do Sul:Son Heung-min",si:"Eslovênia:Jan Oblak",eg:"Egito:Mohamed Salah",hr:"Croácia:Luka Modrić",cz:"Tchéquia:Petr Čech",su:"União Soviética:Lev Yashin"};
+const nat={};for(const[k,v]of Object.entries(N)){const[p,l]=v.split(":");for(const n of l.split(","))nat[n]=[k,p]}
+const FL={br:"#093|2,1,8,6,#fd0;4,2,4,4,#027",es:"#c00|0,2,12,4,#fc0",eng:"#fff|5,0,2,8,#c00;0,3,12,2,#c00",fr:"#fff|0,0,4,8,#039;8,0,4,8,#e23",de:"#d00|0,0,12,3,#000;0,5,12,3,#fc0",ar:"#fff|0,0,12,3,#6be;0,5,12,3,#6be;5,3,2,2,#fb0",it:"#fff|0,0,4,8,#094;8,0,4,8,#c23",nl:"#fff|0,0,12,3,#a12;0,5,12,3,#248",pt:"#d00|0,0,5,8,#060;3,2,4,4,#fc0",be:"#fd0|0,0,4,8,#000;8,0,4,8,#e23",uy:"#fff|0,2,12,1,#03a;0,4,12,1,#03a;0,6,12,1,#03a;0,0,5,4,#fff;1,1,3,2,#fb0",ci:"#fff|0,0,4,8,#f80;8,0,4,8,#096",cm:"#c12|0,0,4,8,#075;8,0,4,8,#fc1;5,3,2,2,#fc1",se:"#06a|3,0,2,8,#fc0;0,3,12,2,#fc0",pl:"#fff|0,4,12,4,#d14",no:"#b12|3,0,3,8,#fff;0,2,12,4,#fff;4,0,1,8,#026;0,3,12,2,#026",cl:"#d52|0,0,12,4,#fff;0,0,4,4,#039;1,1,2,2,#fff",co:"#fd1|0,4,12,2,#039;0,6,12,2,#c12",us:"#fff|0,0,12,1,#b23;0,2,12,1,#b23;0,4,12,1,#b23;0,6,12,1,#b23;0,0,6,4,#336",ch:"#d00|5,1,2,6,#fff;3,3,6,2,#fff",cr:"#fff|0,0,12,2,#027;0,6,12,2,#027;0,3,12,2,#c12",sct:"#05b|0,0,2,1,#fff;2,1,2,1,#fff;4,2,2,1,#fff;5,3,2,2,#fff;6,5,2,1,#fff;8,6,2,1,#fff;10,7,2,1,#fff;10,0,2,1,#fff;8,1,2,1,#fff;6,2,2,1,#fff;4,5,2,1,#fff;2,6,2,1,#fff;0,7,2,1,#fff",ma:"#c12|5,2,2,4,#063;4,3,4,2,#063",sn:"#fe2|0,0,4,8,#084;8,0,4,8,#e12;5,3,2,2,#084",dz:"#fff|0,0,6,8,#063;5,2,3,4,#d21",kr:"#fff|4,2,4,2,#c23;4,4,4,2,#048;1,1,2,1,#000;9,1,2,1,#000;1,6,2,1,#000;9,6,2,1,#000",si:"#05a|0,0,12,3,#fff;0,5,12,3,#d22;2,1,2,3,#05a",eg:"#fff|0,0,12,3,#c12;0,5,12,3,#000;5,3,2,2,#c90",hr:"#fff|0,0,12,3,#d00;0,5,12,3,#169;4,2,2,2,#d00;6,4,2,2,#d00",cz:"#fff|0,4,12,4,#d12;0,0,2,8,#147;2,1,2,6,#147;4,3,2,2,#147",su:"#c00|2,1,2,2,#fc0"};
+const flag=k=>{const[b,r]=FL[k].split("|");return`<svg class="bd" viewBox="0 0 12 8" style="width:27px;margin:0"><rect width="12" height="8" fill="${b}"/>${r.split(";").map(q=>{const[x,y,w,h,f]=q.split(",");return`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`}).join("")}</svg>`};
+const oldflag=k=>k=="su"?"":k.length==2?String.fromCodePoint(...[...k.toUpperCase()].map(x=>127397+x.charCodeAt())):String.fromCodePoint(127988,...[..."gb"+k].map(x=>917504+x.charCodeAt()),917631);
+const CO={"Manchester United":"#c70101","Manchester City":"#5aa7dd",Chelsea:"#0a3fa8",Arsenal:"#d5141c",Barcelona:"#8a1246","Real Madrid":"#8d7a3a",Juventus:"#222",Liverpool:"#b5081f",Milan:"#a8001c","Bayern de Munique":"#c4002b",PSG:"#0b2a5c","Inter de Milão":"#0050a0","Atlético de Madrid":"#c8202f",Tottenham:"#14204f",Santos:"#111"};
+const esc=c=>c.clube?`<span class="es" style="background:${CO[c.clube]||"#345"}">${c.clube.split(" ").length>1?c.clube.split(" ").filter(w=>w!="de").map(w=>w[0]).join(""):c.clube.slice(0,3).toUpperCase()}</span>`:"";
+const inner=c=>{const[k,p]=nat[c.nome];return`<span class="id"><span class="fl">${flag(k)}</span>${p}</span><span class="id">${esc(c)}${c.clube||"Clube não informado"}, ${c.temporada}</span>`};
+const card=(c,i)=>`<a class="c ${c.raridade}" href="#c-${i}"><span class="o"><span>OVR ${OV(c)}</span><span>${c.raridade}</span></span><div class="p">Foto pendente</div><b>${c.nome}</b><small>${c.posicao}</small>${inner(c)}</a>`;
+// ovr,nascimento,6 atributos,especialidades (estimativas)
+const S={"Lendário":["93,1981,93,86,74,96,62,89,Reflexos rápidos;Um contra um;Defesas decisivas", "91,1978,86,91,79,88,50,94,Posicionamento;Liderança;Manuseio seguro", "92,1982,91,90,75,90,53,92,Jogo aéreo;Manuseio;Reflexos", "90,1970,84,88,89,85,49,91,Distribuição;Posicionamento;Liderança", "93,1969,93,88,73,94,51,91,Reflexos;Liderança;Um contra um", "93,1986,82,72,79,77,90,88,Cabeceio;Antecipação;Liderança", "91,1988,85,72,85,92,77,79,Drible;Apoio ofensivo;Cruzamento", "91,1983,87,70,87,88,79,77,Apoio pela direita;Passe decisivo;Resistência", "93,1968,82,52,77,75,96,85,Marcação;Desarme;Leitura de jogo", "94,1973,84,45,66,70,96,86,Antecipação;Desarme;Liderança", "93,1976,83,40,68,71,96,84,Desarme preciso;Antecipação;Marcação", "92,1980,68,55,67,60,94,90,Jogo aéreo;Bloqueios;Liderança", "91,1978,83,42,72,70,92,85,Antecipação;Velocidade na cobertura;Saída de bola", "94,1985,79,76,93,92,74,70,Passe de trivela;Controle de bola;Resistência", "95,1984,80,71,93,96,60,62,Drible curto;Visão de jogo;Controle de bola", "94,1980,70,69,97,91,66,62,Passe decisivo;Controle de ritmo;Visão de jogo", "92,1979,62,73,95,87,63,66,Passe longo;Cobrança de falta;Criatividade", "92,1976,79,70,82,81,88,92,Força física;Desarme;Chegada ao ataque", "91,1976,77,79,86,87,72,86,Versatilidade;Chute de longe;Controle de bola", "94,1972,75,84,92,95,45,82,Controle de bola;Elegância no drible;Passe decisivo", "93,1962,81,78,84,83,88,90,Força física;Desarme;Chegada ao ataque", "96,1985,93,93,82,96,35,81,Drible;Chute potente;Velocidade explosiva", "96,1987,88,95,93,97,32,66,Drible refinado;Cobrança de falta;Visão de jogo", "92,1992,92,85,84,95,31,60,Drible;Criatividade;Passe decisivo", "94,2000,92,96,68,81,42,91,Finalização;Posicionamento ofensivo;Força física", "95,1987,82,95,83,88,52,87,Finalização;Movimentação;Passe decisivo", "94,1977,95,92,83,91,38,79,Arrancada;Chute colocado;Passe decisivo", "93,1976,89,95,76,91,28,78,Finalização;Arrancada;Drible no um contra um", "92,1976,76,95,69,81,35,83,Finalização na área;Posicionamento;Cabeceio"],"Mítico":["93,1986,90,92,91,89,60,88,Reflexos;Saída como líbero;Distribuição","94,1929,95,89,75,95,70,96,Reflexos;Liderança;Jogo aéreo","93,1978,92,92,78,90,55,95,Posicionamento;Reflexos;Liderança",
+"91,1970,91,70,86,85,86,82,Apoio pela direita;Resistência;Cruzamento","92,1973,95,83,85,85,83,88,Velocidade explosiva;Chute potente;Cruzamento","94,1945,82,70,88,84,95,84,Liderança;Saída de bola;Leitura de jogo","93,1991,84,60,73,73,94,91,Marcação;Força física;Jogo aéreo",
+"95,1980,91,88,91,96,35,80,Drible refinado;Criatividade;Cobrança de falta","93,1982,87,87,89,90,45,76,Arrancada;Visão de jogo;Chute de longe","93,1972,82,83,91,94,55,8
